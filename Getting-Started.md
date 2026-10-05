@@ -32,6 +32,8 @@ This enables WSL2 and installs Ubuntu. Restart your machine if prompted.
 See [WSL installation](https://learn.microsoft.com/en-us/windows/wsl/install)
 for more details.
 
+[Back to top](#contents)
+
 ## Prerequisites
 
 Before installing, make sure you have:
@@ -80,6 +82,8 @@ Quick list:
 - `docker` (with Compose and buildx)
 - Language toolchains as needed (Go, Python, Node.js, .NET)
 
+[Back to top](#contents)
+
 ## Installation
 
 Clone or update your checkout, then run the installer from the repository root:
@@ -98,9 +102,13 @@ Files are copied, not symlinked, so installed content survives moving or deletin
 
 **Important:** The installer never prunes. If you rename or remove an agent or skill, you must delete the stale copy from `~/.claude/` by hand. For v3.0.0, the `arch-docs` skill was renamed to `design-docs-writer` — delete `~/.claude/skills/arch-docs/` after installing.
 
+[Back to top](#contents)
+
 ## After Installation: Restart Claude Code
 
 Reload Claude Code to pick up the new agents and skills.
+
+[Back to top](#contents)
 
 ## Using Agents
 
@@ -128,9 +136,13 @@ For work that changes behavior or adds a feature, start at the top:
 4. **Review** (superpowers) — Check the work
 5. **Finish** (superpowers) — Merge, PR, or keep open
 
+[Back to top](#contents)
+
 ## What Happens If a Skill Is Missing
 
 Claude Code skips missing optional skills with only a debug-log warning, so agents degrade but do not break. Required skills are few: `superpowers` and the language-specific LSP plugins.
+
+[Back to top](#contents)
 
 ## Learn More
 
@@ -139,3 +151,5 @@ Claude Code skips missing optional skills with only a debug-log warning, so agen
 - **[[Skills]]** — Portable tools you can invoke explicitly
 - **[[Rules-and-Conventions]]** — How coding standards work
 - **[Full README](https://github.com/twistingmercury/agents-skills/blob/develop/README.md)** — Toolchain installation tables, versioning, testing
+
+[Back to top](#contents)

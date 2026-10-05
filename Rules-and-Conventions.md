@@ -39,6 +39,8 @@ Coding standards and conventions live in `~/.claude/rules/` as rule files, not i
 
 When you create the first `.go` file in a project, the `go/go.md` rule loads automatically. Same for other file types.
 
+[Back to top](#contents)
+
 ## Always-On Rules
 
 ### Agent Delegation
@@ -83,6 +85,8 @@ When you create the first `.go` file in a project, the `go/go.md` rule loads aut
 
 [Full library-docs rule](https://github.com/twistingmercury/agents-skills/blob/develop/rules/library-docs.md).
 
+[Back to top](#contents)
+
 ## Language-Specific Rules
 
 ### Go
@@ -115,6 +119,8 @@ Two files:
 
 [Docker rule](https://github.com/twistingmercury/agents-skills/blob/develop/rules/docker.md).
 
+[Back to top](#contents)
+
 ## How Standards Live Once
 
 Each rule file is the source of truth. Agents point at rules in `~/.claude/rules/` instead of carrying standards inline. When a standard changes:
@@ -124,6 +130,8 @@ Each rule file is the source of truth. Agents point at rules in `~/.claude/rules
 3. All agents using that rule pick up the change automatically
 
 This prevents drift and reduces duplication.
+
+[Back to top](#contents)
 
 ## Clean Architecture
 
@@ -139,6 +147,8 @@ The architecture rules embed clean architecture principles:
 
 Go projects get a full architecture rule (`go/architecture.md`). Other languages get code-shape guidance and can follow the same principles.
 
+[Back to top](#contents)
+
 ## Project-Specific Rules
 
 The rules in this catalog are a reference implementation. Adapt them to your project:
@@ -148,6 +158,8 @@ The rules in this catalog are a reference implementation. Adapt them to your pro
 - Update agent prompts to point at your project's rules instead of (or in addition to) the installed ones
 
 The installer never modifies `~/.claude/CLAUDE.md`, so you can safely add project-specific guidance there without worrying about updates overwriting it.
+
+[Back to top](#contents)
 
 ---
 

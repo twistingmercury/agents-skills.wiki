@@ -60,6 +60,8 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 **Rules:** Clean architecture, storage-only philosophy (databases store data and enforce integrity, not business logic). See [agent file](https://github.com/twistingmercury/agents-skills/blob/develop/agents/agnostic/data-architect.md).
 
+[Back to top](#contents)
+
 ## Implementation Specialists
 
 ### Go Software Engineer
@@ -163,6 +165,8 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 **Constraints:** Never run `terraform apply` or touch shared/staging/production clusters. `kubectl` and `helm install` only on minikube.
 
+[Back to top](#contents)
+
 ## Documentation Specialist
 
 ### Technical Writer
@@ -180,6 +184,8 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 **Rules:** Markdown linting (markdownlint), snake_case for new filenames, preserve conventional names (README.md, CHANGELOG.md, LICENSE), no duplicated content (link instead).
 
+[Back to top](#contents)
+
 ## Utility Agent
 
 ### RLM Subcall Agent
@@ -194,6 +200,8 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 **Preloaded skills:** None. Works inside the `rlm` skill's persistent loop.
 
+[Back to top](#contents)
+
 ---
 
 ## Relationship Summary
@@ -204,3 +212,5 @@ These agents design and specify. They work from approved brainstorm output, retu
 - RLM subcall agent **extracts** from large contexts inside the `rlm` skill
 
 [Full agent list](https://github.com/twistingmercury/agents-skills/blob/develop/agents/ABOUT-THE-AGENTS.md)
+
+[Back to top](#contents)

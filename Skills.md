@@ -31,6 +31,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 
 **Invocation:** Use with the `finishing-a-development-branch` superpowers skill, or invoke directly when you want a readiness audit.
 
+[Back to top](#contents)
+
 ## Design Docs Writer
 
 **Purpose:** Create and update versioned architecture documents under `docs/architecture/`.
@@ -58,6 +60,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 
 **Preloaded by:** `api architect`, `data architect`.
 
+[Back to top](#contents)
+
 ## Docker-First CI
 
 **Purpose:** Implement and harden Docker-first build, test, and release pipelines.
@@ -77,6 +81,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 
 **Read more:** [Full skill reference](https://github.com/twistingmercury/agents-skills/blob/develop/skills/docker-first-ci/SKILL.md).
 
+[Back to top](#contents)
+
 ## Mermaid Diagrams
 
 **Purpose:** Write Mermaid diagrams as local plain-text fenced code blocks, never send to online renderers.
@@ -90,6 +96,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 **Preloaded by:** `api architect`, `data architect`, `technical writer`.
 
 **Read more:** [Mermaid skill guide](https://github.com/twistingmercury/agents-skills/blob/develop/skills/mermaid-diagrams/SKILL.md).
+
+[Back to top](#contents)
 
 ## Prime
 
@@ -105,6 +113,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 **Preloaded by:** No agents (commonly invoked at the start of work).
 
 **Read more:** [Prime skill](https://github.com/twistingmercury/agents-skills/blob/develop/skills/prime/SKILL.md).
+
+[Back to top](#contents)
 
 ## Python UV Starter
 
@@ -122,6 +132,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 **Preloaded by:** No agents (used as a standalone skill).
 
 **Read more:** [Python UV Starter](https://github.com/twistingmercury/agents-skills/blob/develop/skills/python-uv-starter/SKILL.md).
+
+[Back to top](#contents)
 
 ## README Writer
 
@@ -145,6 +157,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 
 **Read more:** [README Writer](https://github.com/twistingmercury/agents-skills/blob/develop/skills/readme-writer/SKILL.md).
 
+[Back to top](#contents)
+
 ## RLM (Recursive Language Model)
 
 **Purpose:** Run long-context tasks using a persistent local REPL.
@@ -167,6 +181,8 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 
 **Read more:** [RLM skill](https://github.com/twistingmercury/agents-skills/blob/develop/skills/rlm/SKILL.md).
 
+[Back to top](#contents)
+
 ---
 
 ## Skill Invocation
@@ -183,3 +199,5 @@ Most skills are preloaded into specific agents (e.g., `design-docs-writer` is pr
 - `/check-push-readiness` — Audit unpushed commits
 
 [Full skills directory](https://github.com/twistingmercury/agents-skills/tree/develop/skills)
+
+[Back to top](#contents)

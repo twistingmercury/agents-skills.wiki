@@ -26,6 +26,8 @@ This is guidance, not a rule. A Python service might keep the Python engineer an
 | .NET service/app | dotnet software engineer | devops engineer, api architect |
 | React frontend | react software engineer | technical writer |
 
+[Back to top](#contents)
+
 ## Example: Python Project
 
 Create or edit `.claude/settings.local.json` at the root of your project. Here's what a Python project might look like:
@@ -61,6 +63,8 @@ Create or edit `.claude/settings.local.json` at the root of your project. Here's
 
 **`enabledPlugins`** — Disable plugins you don't need. The `gopls-lsp` plugin is required for Go work (see the README), so non-Go projects can set it to `false` locally.
 
+[Back to top](#contents)
+
 ## Automated Setup: Disable Unused Agents and Skills
 
 Rather than manually editing `.claude/settings.local.json`, you can have Claude suggest which agents and skills to turn off based on your project. Copy the prompt below and paste it directly into Claude Code inside your own project — the prompt is a starting point and you should review the proposed list before confirming.
@@ -87,9 +91,13 @@ Once you have my confirmation or adjustments, write to `.claude/settings.local.j
 
 Review Claude's proposal carefully before confirming so it matches your project's actual needs.
 
+[Back to top](#contents)
+
 ## Re-enable Something Later
 
 Just remove the line from your settings file. You're editing a text file, not uninstalling anything.
+
+[Back to top](#contents)
 
 ## Where the File Lives
 
@@ -97,6 +105,10 @@ Just remove the line from your settings file. You're editing a text file, not un
 - **Gitignored**: Yes — this is personal to your local environment
 - **Shared settings**: If you want team-wide settings, use `.claude/settings.json` instead (committed, so the whole team sees it)
 
+[Back to top](#contents)
+
 ## Scope and Precedence
 
 Settings at `.claude/settings.local.json` override any shared `.claude/settings.json` in the same project. Both are scoped to your project; they don't affect other projects on your machine. For global settings that apply everywhere, you'd edit `~/.claude/settings.json` (your user-level settings).
+
+[Back to top](#contents)

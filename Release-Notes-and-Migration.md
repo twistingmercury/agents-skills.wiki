@@ -46,6 +46,8 @@ One breaking change: the `arch-docs` skill was renamed to `design-docs-writer`.
 
 The skill itself is unchanged — only the name. All your existing `docs/architecture/` documents continue to work.
 
+[Back to top](#contents)
+
 ---
 
 ## v2.1.0 (October 5, 2026)
@@ -77,6 +79,8 @@ documentation.
 2. Restart Claude Code
 3. No breaking changes; existing work continues
 4. If you use RLM, the state directory moves from `.mnemonic/rlm_state/` to `.rlm/` — reinitialize with `init` or `init-corpus` if needed
+
+[Back to top](#contents)
 
 ---
 
@@ -134,6 +138,8 @@ If your workflows reference these agents, switch to the new flow:
 - **`technical writer`** is unchanged
 - All implementation agents still point at their rule files and carry the same standards
 
+[Back to top](#contents)
+
 ---
 
 ## Checking Your Version
@@ -150,9 +156,13 @@ Or read the `README.md` header:
 head -10 README.md | grep Version
 ```
 
+[Back to top](#contents)
+
 ## Full Changelog
 
 For complete details (including minor changes, fixes, and examples), see the [full CHANGELOG.md](https://github.com/twistingmercury/agents-skills/blob/develop/CHANGELOG.md).
+
+[Back to top](#contents)
 
 ---
 
