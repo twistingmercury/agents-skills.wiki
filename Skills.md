@@ -1,5 +1,17 @@
 # Skills
 
+## Contents
+
+- [Check Push Readiness](#check-push-readiness)
+- [Design Docs Writer](#design-docs-writer)
+- [Docker-First CI](#docker-first-ci)
+- [Mermaid Diagrams](#mermaid-diagrams)
+- [Prime](#prime)
+- [Python UV Starter](#python-uv-starter)
+- [README Writer](#readme-writer)
+- [RLM (Recursive Language Model)](#rlm-recursive-language-model)
+- [Skill Invocation](#skill-invocation)
+
 Eight portable skills handle common tasks. Some are invoked explicitly; others are preloaded into agents.
 
 ## Check Push Readiness

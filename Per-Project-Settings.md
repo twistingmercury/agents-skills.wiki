@@ -1,5 +1,15 @@
 # Per-Project Settings
 
+## Contents
+
+- [What Your Project Likely Needs](#what-your-project-likely-needs)
+- [Example: Python Project](#example-python-project)
+  - [What Each Section Does](#what-each-section-does)
+- [Automated Setup: Disable Unused Agents and Skills](#automated-setup-disable-unused-agents-and-skills)
+- [Re-enable Something Later](#re-enable-something-later)
+- [Where the File Lives](#where-the-file-lives)
+- [Scope and Precedence](#scope-and-precedence)
+
 When you install the agent ecosystem, all agents and skills load into every session by default. That can burn context on features your project doesn't need.
 
 You can turn off unused agents and skills for your project using `.claude/settings.local.json` — a per-project, gitignored settings file that only you see. This keeps your session lean and helps Claude route requests to the right specialist.

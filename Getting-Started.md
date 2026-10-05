@@ -1,5 +1,20 @@
 # Getting Started
 
+## Contents
+
+- [Windows users: use WSL2](#windows-users-use-wsl2)
+- [Prerequisites](#prerequisites)
+  - [Claude Code plugins and skills](#claude-code-plugins-and-skills)
+  - [MCP server: Context7](#mcp-server-context7)
+  - [Local tools](#local-tools)
+- [Installation](#installation)
+- [After Installation: Restart Claude Code](#after-installation-restart-claude-code)
+- [Using Agents](#using-agents)
+  - [Request a specialist by name](#request-a-specialist-by-name)
+  - [The superpowers flow](#the-superpowers-flow)
+- [What Happens If a Skill Is Missing](#what-happens-if-a-skill-is-missing)
+- [Learn More](#learn-more)
+
 ## Windows users: use WSL2
 
 This repository uses bash scripts and GNU make. The installation

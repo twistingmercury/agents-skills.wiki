@@ -1,5 +1,25 @@
 # Release Notes and Migration
 
+## Contents
+
+- [v3.0.0 (October 5, 2026)](#v300-october-5-2026)
+  - [What's New](#whats-new)
+  - [Breaking Change](#breaking-change)
+  - [Upgrade Steps](#upgrade-steps)
+- [v2.1.0 (October 5, 2026)](#v210-october-5-2026)
+  - [Major Updates](#major-updates)
+  - [Added](#added)
+  - [Changed](#changed)
+  - [Upgrade Steps](#upgrade-steps-1)
+- [v2.0.0 (September 30, 2026)](#v200-september-30-2026)
+  - [Major Refactor](#major-refactor)
+  - [Breaking Changes](#breaking-changes)
+  - [Major Changes](#major-changes)
+  - [Upgrade Steps](#upgrade-steps-2)
+  - [What Stays the Same](#what-stays-the-same)
+- [Checking Your Version](#checking-your-version)
+- [Full Changelog](#full-changelog)
+
 Track releases and upgrade paths for the agent ecosystem.
 
 **Current version:** v3.0.0 (October 5, 2026)

@@ -1,5 +1,20 @@
 # Agents
 
+## Contents
+
+- [API Architect](#api-architect)
+- [Data Architect](#data-architect)
+- [Go Software Engineer](#go-software-engineer)
+- [Python Software Engineer](#python-software-engineer)
+- [C# / .NET Software Engineer](#c--net-software-engineer)
+- [React Software Engineer](#react-software-engineer)
+- [Shell Script Engineer](#shell-script-engineer)
+- [Data Engineer](#data-engineer)
+- [DevOps Engineer](#devops-engineer)
+- [Technical Writer](#technical-writer)
+- [RLM Subcall Agent](#rlm-subcall-agent)
+- [Relationship Summary](#relationship-summary)
+
 Eleven specialist agents cover implementation, architecture, operations, and documentation. Two are consultants; the rest take the implementer seat and return.
 
 ## Architecture Consultants

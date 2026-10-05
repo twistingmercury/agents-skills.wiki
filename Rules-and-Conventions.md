@@ -1,5 +1,21 @@
 # Rules and Conventions
 
+## Contents
+
+- [How Rules Load](#how-rules-load)
+- [Always-On Rules](#always-on-rules)
+  - [Agent Delegation](#agent-delegation)
+  - [Code Shape](#code-shape)
+  - [Library Documentation (Context7)](#library-documentation-context7)
+- [Language-Specific Rules](#language-specific-rules)
+  - [Go](#go)
+  - [Python](#python)
+  - [Shell / BATS](#shell--bats)
+  - [Docker](#docker)
+- [How Standards Live Once](#how-standards-live-once)
+- [Clean Architecture](#clean-architecture)
+- [Project-Specific Rules](#project-specific-rules)
+
 Coding standards and conventions live in `~/.claude/rules/` as rule files, not in agent prompts. This keeps standards centralized, versioned, and easy to update.
 
 ## How Rules Load
