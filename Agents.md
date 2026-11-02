@@ -34,8 +34,9 @@ These agents design and specify. They work from approved brainstorm output, retu
   mapping
 
 **Output:**
-- Architecture summary in `docs/architecture/04_communication_patterns_vNN.md`
-- API ADRs appended to `docs/architecture/02_architectural_decisions_vNN.md`
+
+- Architecture summary in `docs/design/04_communication_patterns.md`
+- API ADRs appended to `docs/design/02_architectural_decisions.md`
 - Machine-readable spec files in `docs/api/` (OpenAPI YAML, GraphQL schema, `.proto` files, or AsyncAPI YAML)
 
 **Preloaded skills:** `design-docs-writer`, `mermaid-diagrams`, `elements-of-style:writing-clearly-and-concisely`
@@ -47,13 +48,15 @@ These agents design and specify. They work from approved brainstorm output, retu
 **Job:** Select stores and design data models, schemas, index strategies, and migration plans for relational (PostgreSQL, MySQL, SQL Server), document (MongoDB), wide-column (Cassandra), and graph (Neo4j) stores.
 
 **When to use:**
+
 - A database must be chosen and its schema designed
 - A data model needs to be designed from access patterns
 - Schema design requires a family-specific approach (relational, document, wide-column, or graph)
 
 **Output:**
-- Architecture summary in `docs/architecture/08_data_architecture_vNN.md`
-- Data ADRs appended to `docs/architecture/02_architectural_decisions_vNN.md`
+
+- Architecture summary in `docs/design/08_data_architecture.md`
+- Data ADRs appended to `docs/design/02_architectural_decisions.md`
 - Migration plan for the `data engineer` to implement
 
 **Preloaded skills:** `design-docs-writer`, `mermaid-diagrams`, `elements-of-style:writing-clearly-and-concisely`
@@ -64,11 +67,15 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 ## Implementation Specialists
 
+The language engineers and the `devops engineer` are for multi-file or
+test-driven work. Small edits stay inline in the main session.
+
 ### Go Software Engineer
 
 **Job:** Write production Go code with comprehensive tests from unit through black-box E2E.
 
 **When to use:**
+
 - Implementing new Go features and services
 - Refactoring for idiomatic design and maintainability
 - Fixing bugs and optimizing performance
@@ -76,13 +83,14 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 **Preloaded skills:** `superpowers:verification-before-completion`, `superpowers:test-driven-development`, `superpowers:systematic-debugging`, `superpowers:receiving-code-review`
 
-**Rules:** `~/.claude/rules/go/go.md` (code shape, style, testing) and `~/.claude/rules/go/architecture.md` (dependency rule, vertical slices, service/CLI/hybrid layout, API style guide, CLI conventions).
+**Rules:** `~/.claude/rules/go/go.md` (API design, code shape, errors, concurrency, performance, testing, security, and dependencies) and `~/.claude/rules/go/architecture.md` (dependency rule, vertical slices, service/CLI/hybrid layout, API style guide, CLI conventions).
 
 ### Python Software Engineer
 
 **Job:** Write production Python code with tests and clean architecture.
 
 **When to use:**
+
 - Implementing new Python services and libraries
 - Refactoring for clarity and maintainability
 - Writing pytest-based tests
@@ -97,6 +105,7 @@ These agents design and specify. They work from approved brainstorm output, retu
 **Job:** Write production .NET 10 code with comprehensive testing.
 
 **When to use:**
+
 - Implementing new .NET services and applications
 - Refactoring for clean architecture and maintainability
 - Writing xUnit or NUnit tests
@@ -111,20 +120,22 @@ These agents design and specify. They work from approved brainstorm output, retu
 **Job:** Build production React 19 applications with TypeScript, Vite, and comprehensive testing.
 
 **When to use:**
+
 - Building or refactoring React applications
 - Designing component and route architectures
 - Writing Vitest and React Testing Library tests
-- Building accessible UIs with Tailwind CSS
+- Building accessible UIs
 
 **Preloaded skills:** `superpowers:verification-before-completion`, `superpowers:test-driven-development`, `superpowers:systematic-debugging`, `superpowers:receiving-code-review`, `frontend-design:frontend-design`
 
-**Rules:** TypeScript strict mode, TanStack Query for server state, React Router for routing, Tailwind for styling, security as a first-class concern.
+**Rules:** `~/.claude/rules/react/react.md` (style, components, state and data, security, accessibility, tests, and layout). The rule loads for `*.ts` and `*.tsx` files.
 
 ### Shell Script Engineer
 
 **Job:** Write production-grade bash scripts with BATS test coverage.
 
 **When to use:**
+
 - Creating new automation, build, or deployment scripts
 - Refactoring scripts for clarity and maintainability
 - Building reusable script libraries
@@ -132,13 +143,14 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 **Preloaded skills:** `superpowers:test-driven-development`, `superpowers:verification-before-completion`, `superpowers:systematic-debugging`, `superpowers:receiving-code-review`
 
-**Rules:** `~/.claude/rules/shell/shell.md` (POSIX shell, readability, guard clauses, naming) and `~/.claude/rules/shell/bats.md` (BATS test structure and assertions).
+**Rules:** `~/.claude/rules/shell/shell.md` (structure, naming and quoting, portability, guards and functions) and `~/.claude/rules/shell/bats.md` (BATS test structure and assertions).
 
 ### Data Engineer
 
 **Job:** Implement approved data designs as native migrations, schema definitions, and data scripts.
 
 **When to use:**
+
 - Writing migrations from an approved data design
 - Implementing schema changes in relational, document, wide-column, or graph stores
 - Creating data transformation scripts
@@ -153,6 +165,7 @@ These agents design and specify. They work from approved brainstorm output, retu
 **Job:** Build Dockerfiles, CI/CD pipelines, and deployment infrastructure.
 
 **When to use:**
+
 - Creating or optimizing Dockerfiles and container workflows
 - Building CI/CD pipelines (GitHub Actions, Azure DevOps, GitLab CI)
 - Implementing build metadata and version injection
@@ -161,7 +174,7 @@ These agents design and specify. They work from approved brainstorm output, retu
 
 **Preloaded skills:** `superpowers:verification-before-completion`, `superpowers:systematic-debugging`
 
-**Rules:** `~/.claude/rules/docker.md` (Dockerfile structure, multi-stage builds, testing, versioning). Polyglot support (detects `go.mod`, `package.json`, `pyproject.toml`, `.csproj`, etc.).
+**Rules:** `~/.claude/rules/docker.md` (stages, build metadata, runtime and security). Polyglot support (detects `go.mod`, `package.json`, `pyproject.toml`, `.csproj`, etc.).
 
 **Constraints:** Never run `terraform apply` or touch shared/staging/production clusters. `kubectl` and `helm install` only on minikube.
 
@@ -174,6 +187,7 @@ These agents design and specify. They work from approved brainstorm output, retu
 **Job:** Create and maintain README, CHANGELOG, and project guides.
 
 **When to use:**
+
 - Creating or updating root README.md
 - Maintaining CHANGELOG.md
 - Writing guides and getting-started docs

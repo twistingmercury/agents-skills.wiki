@@ -2,27 +2,125 @@
 
 ## Contents
 
-- [v3.0.0 (October 5, 2026)](#v300-october-5-2026)
+- [v4.3.0 (November 2, 2026)](#v430-november-2-2026)
   - [What's New](#whats-new)
   - [Breaking Change](#breaking-change)
   - [Upgrade Steps](#upgrade-steps)
+- [v4.2.0 (October 22, 2026)](#v420-october-22-2026)
+  - [What's New](#whats-new-1)
+  - [Upgrade Steps](#upgrade-steps-1)
+- [v4.1.0 (October 8, 2026)](#v410-october-8-2026)
+  - [What's New](#whats-new-2)
+  - [Upgrade Steps](#upgrade-steps-2)
+- [v4.0.0 (October 6, 2026)](#v400-october-6-2026)
+  - [Breaking Changes](#breaking-changes)
+  - [Upgrade Steps](#upgrade-steps-3)
+- [v3.0.0 (October 5, 2026)](#v300-october-5-2026)
+  - [What's New](#whats-new-3)
+  - [Breaking Change](#breaking-change-1)
+  - [Upgrade Steps](#upgrade-steps-4)
 - [v2.1.0 (October 5, 2026)](#v210-october-5-2026)
   - [Major Updates](#major-updates)
   - [Added](#added)
   - [Changed](#changed)
-  - [Upgrade Steps](#upgrade-steps-1)
+  - [Upgrade Steps](#upgrade-steps-5)
 - [v2.0.0 (September 30, 2026)](#v200-september-30-2026)
   - [Major Refactor](#major-refactor)
-  - [Breaking Changes](#breaking-changes)
+  - [Breaking Changes](#breaking-changes-1)
   - [Major Changes](#major-changes)
-  - [Upgrade Steps](#upgrade-steps-2)
+  - [Upgrade Steps](#upgrade-steps-6)
   - [What Stays the Same](#what-stays-the-same)
 - [Checking Your Version](#checking-your-version)
 - [Full Changelog](#full-changelog)
 
 Track releases and upgrade paths for the agent ecosystem.
 
-**Current version:** v3.0.0 (October 5, 2026)
+**Current version:** v4.3.0 (November 2, 2026)
+
+## v4.3.0 (November 2, 2026)
+
+### What's New
+
+- **New skill:** `scaffold-project` stands up a new project from one of the owner's GitHub template repositories, starting with `twistingmercury/scaffold-go-cli`. See [[Skills]].
+- **New rule:** `rules/obvious-code.md` is always loaded. It covers how code reads and complements `code-shape.md`. See [[Rules-and-Conventions]].
+
+### Breaking Change
+
+- **Removed skill:** `python-uv-starter`. `scaffold-project` and the template repositories replace the `*-starter` skills.
+- **What breaks:** `/python-uv-starter` no longer works.
+- **Invocation:** Use `/scaffold-project` for new projects.
+
+### Upgrade Steps
+
+1. Update your checkout to v4.3.0.
+2. Run `make install` to copy `obvious-code.md` to `~/.claude/rules/` and to install `scaffold-project`.
+3. **Delete the stale copy:** Remove `~/.claude/skills/python-uv-starter/` by hand (the installer never prunes).
+4. Restart Claude Code.
+
+[Back to top](#contents)
+
+---
+
+## v4.2.0 (October 22, 2026)
+
+### What's New
+
+Four rules are now always loaded:
+
+- `build-and-ci.md`: local runs equal CI, no build caches, exact Docker cleanup
+- `git-push.md`: push only when the owner asks, and run `check-push-readiness` first
+- `secrets.md`: never read or print credentials from the environment
+- `working-style.md`: simplicity, verify before asking, deferred findings go to GitHub issues
+
+See [[Rules-and-Conventions]].
+
+### Upgrade Steps
+
+1. Update your checkout to v4.2.0.
+2. Run `make install` to copy the four rules to `~/.claude/rules/`.
+3. Restart Claude Code.
+
+[Back to top](#contents)
+
+---
+
+## v4.1.0 (October 8, 2026)
+
+### What's New
+
+- **React rule:** The React and TypeScript standards live in `rules/react/react.md`, a path-scoped rule for `*.ts` and `*.tsx` files. The `react software engineer` points at it.
+- **Delegation threshold:** `rules/agent-delegation.md` has a "When to delegate" section. Implementation is delegated for work that touches about three or more files, needs a test-fix loop, runs under `superpowers:subagent-driven-development`, or runs in parallel. Other work stays inline.
+- **Shared git policy:** The git policy lives once in `rules/agent-delegation.md`, not in each agent file.
+- **Small edits inline:** The language engineers and the `devops engineer` are described as for multi-file or test-driven work.
+
+### Upgrade Steps
+
+1. Update your checkout to v4.1.0.
+2. Run `make install` so the agents and the delegation rule stay in step.
+3. Restart Claude Code.
+
+[Back to top](#contents)
+
+---
+
+## v4.0.0 (October 6, 2026)
+
+### Breaking Changes
+
+- **Design document names and versioning:** `design-docs-writer` no longer adds `_vNN` suffixes. Files are named `NN_document_name.md`, and `version`, `date`, and `notes` live in YAML frontmatter. An update edits the document in place and bumps `version`. It never creates a successor file.
+- **Design document location:** Documents go under `docs/design/` instead of `docs/architecture/`. The `api architect`, `data architect`, `agents/ABOUT-THE-AGENTS.md`, and `rules/agent-delegation.md` point at the new path.
+
+### Upgrade Steps
+
+1. Update your checkout to v4.0.0.
+2. Run `make install`.
+3. Move existing `docs/architecture/` files to `docs/design/` by hand.
+4. Migrate versioned design documents by hand: rename the latest `NN_document_name_vNN.md` to `NN_document_name.md`, add the `version`, `date`, and `notes` frontmatter, and delete the older `_vNN` copies. Git history keeps them. The skill only finds files named `NN_document_name.md`.
+5. Restart Claude Code.
+
+[Back to top](#contents)
+
+---
 
 ## v3.0.0 (October 5, 2026)
 
@@ -89,7 +187,7 @@ documentation.
 ### Major Refactor
 
 Agents now point at centralized rules, the installer flattens structure,
-superpowers owns the full workflow, and four agents were retired.
+superpowers owns the full workflow, and five agents were retired.
 
 ### Breaking Changes
 
@@ -99,6 +197,9 @@ Work that routed to these agents **no longer works**:
 - **Go software architect** — Retired. Design judgment lives in `rules/go/architecture.md`; superpowers handles planning
 - **Code reviewer agent** — Retired. Superpowers owns code review; standalone audits use the `code-review` skill
 - **BATS test engineer** — Retired. The `shell script engineer` now owns BATS tests as part of TDD
+- **Go e2e test engineer** — Retired. The `go software engineer` now owns black-box E2E tests under `tests/`
+
+The `shell-script`, `code-review`, and `capture-requirements` skills were also retired.
 
 If your workflows reference these agents, switch to the new flow:
 

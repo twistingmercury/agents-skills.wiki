@@ -55,6 +55,7 @@ Install plugins inside Claude Code:
 /plugin install superpowers@claude-plugins-official
 /plugin install gopls-lsp@claude-plugins-official
 /plugin install pyright-lsp@claude-plugins-official
+/plugin marketplace add obra/superpowers-marketplace
 /plugin install elements-of-style@superpowers-marketplace
 /plugin install frontend-design@claude-plugins-official
 ```
@@ -80,6 +81,7 @@ Quick list:
 - `bash`, `git`, `make`, Python 3.11+, `bats`
 - `shellcheck`, `markdownlint` (for linting)
 - `docker` (with Compose and buildx)
+- `gh` (GitHub CLI, used by `scaffold-project`)
 - Language toolchains as needed (Go, Python, Node.js, .NET)
 
 [Back to top](#contents)
@@ -100,7 +102,7 @@ The installer runs three phases:
 
 Files are copied, not symlinked, so installed content survives moving or deleting the repo.
 
-**Important:** The installer never prunes. If you rename or remove an agent or skill, you must delete the stale copy from `~/.claude/` by hand. For v3.0.0, the `arch-docs` skill was renamed to `design-docs-writer` — delete `~/.claude/skills/arch-docs/` after installing.
+**Important:** The installer never prunes. If you rename or remove an agent or skill, you must delete the stale copy from `~/.claude/` by hand. Some releases rename or remove items, and the stale copies must be deleted by hand. For example, `~/.claude/skills/python-uv-starter/` was removed in v4.3.0. See [[Release-Notes-and-Migration]] for each release's upgrade steps.
 
 [Back to top](#contents)
 
@@ -140,7 +142,7 @@ For work that changes behavior or adds a feature, start at the top:
 
 ## What Happens If a Skill Is Missing
 
-Claude Code skips missing optional skills with only a debug-log warning, so agents degrade but do not break. Required skills are few: `superpowers` and the language-specific LSP plugins.
+Claude Code skips missing optional skills with only a debug-log warning, so agents degrade but do not break. Required skills are few: `superpowers`, `gopls-lsp`, `pyright-lsp`, and `python-debugpy`.
 
 [Back to top](#contents)
 
@@ -150,6 +152,7 @@ Claude Code skips missing optional skills with only a debug-log warning, so agen
 - **[[Agents]]** — Meet each specialist
 - **[[Skills]]** — Portable tools you can invoke explicitly
 - **[[Rules-and-Conventions]]** — How coding standards work
+- **[[Release-Notes-and-Migration]]** — What changed in each release and the upgrade steps
 - **[Full README](https://github.com/twistingmercury/agents-skills/blob/develop/README.md)** — Toolchain installation tables, versioning, testing
 
 [Back to top](#contents)

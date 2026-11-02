@@ -19,7 +19,7 @@ You can turn off unused agents and skills for your project using `.claude/settin
 This is guidance, not a rule. A Python service might keep the Python engineer and devops engineer, but turn off the Go, .NET, and React engineers.
 
 | Project Type | Keep These Agents | Also Consider |
-|---|---|---|
+| --- | --- | --- |
 | Python service/app | python software engineer | devops engineer, technical writer |
 | Go service/app | go software engineer | devops engineer, api architect |
 | Shell scripts/tooling | shell script engineer | devops engineer |
@@ -44,7 +44,6 @@ Create or edit `.claude/settings.local.json` at the root of your project. Here's
     ]
   },
   "skillOverrides": {
-    "python-uv-starter": "off",
     "rlm": "off"
   },
   "enabledPlugins": {
@@ -58,7 +57,7 @@ Create or edit `.claude/settings.local.json` at the root of your project. Here's
 **`permissions.deny`** — Claude won't invoke these agents. A Python project doesn't need the Go, .NET, React engineers (those are for other languages), the API architect (if not designing APIs), or the RLM subcall agent (if not using RLM).
 
 **`skillOverrides`** — Controls skill visibility and loading:
-- `"python-uv-starter"`: Turn off once you've scaffolded your project (it's only for new projects).
+
 - `"rlm"`: Turn off unless you're building with RLM loops.
 
 **`enabledPlugins`** — Disable plugins you don't need. The `gopls-lsp` plugin is required for Go work (see the README), so non-Go projects can set it to `false` locally.
@@ -76,7 +75,7 @@ List all agents and skills from the catalog that are currently installed in ~/.c
 
 Agents: shell script engineer, devops engineer, react software engineer, api architect, go software engineer, data architect, data engineer, technical writer, rlm subcall agent, dotnet software engineer, python software engineer
 
-Skills: check-push-readiness, design-docs-writer, docker-first-ci, mermaid-diagrams, prime, python-uv-starter, readme-writer, rlm
+Skills: check-push-readiness, design-docs-writer, docker-first-ci, mermaid-diagrams, prime, readme-writer, rlm, scaffold-project
 
 Based on what you found about the project, propose which agents and skills should be turned off. For each one, briefly state why (e.g., "go software engineer: project is Python-only"). Give me the full proposed list and STOP — wait for me to confirm or adjust it before writing anything.
 
