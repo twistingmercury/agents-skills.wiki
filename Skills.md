@@ -5,6 +5,7 @@
 - [Check Push Readiness](#check-push-readiness)
 - [Design Docs Writer](#design-docs-writer)
 - [Docker-First CI](#docker-first-ci)
+- [Issue Writer](#issue-writer)
 - [Mermaid Diagrams](#mermaid-diagrams)
 - [Prime](#prime)
 - [README Writer](#readme-writer)
@@ -12,7 +13,7 @@
 - [Scaffold Project](#scaffold-project)
 - [Skill Invocation](#skill-invocation)
 
-Eight portable skills handle common tasks. Some are invoked explicitly; others are preloaded into agents.
+Nine portable skills handle common tasks. Some are invoked explicitly; others are preloaded into agents.
 
 ## Check Push Readiness
 
@@ -89,6 +90,31 @@ Eight portable skills handle common tasks. Some are invoked explicitly; others a
 **Preloaded by:** No agents (used as a standalone skill).
 
 **Read more:** [Full skill reference](https://github.com/twistingmercury/agents-skills/blob/develop/skills/docker-first-ci/SKILL.md).
+
+[Back to top](#contents)
+
+## Issue Writer
+
+**Purpose:** Write or update an issue in the project's tracker from a fixed template.
+
+**When to use:** Filing a bug, enhancement, or deferred finding, or when asked to open, write, or update an issue.
+
+**Template sections:** Context, The Work, Expected Result.
+
+**How it works:**
+
+- Posts with `gh issue create` or `gh issue edit`, passing the body with `--body-file`. Asks which tracker to use if the repo has no GitHub remote.
+- Writes a short, imperative title kept out of the body.
+- Shows the draft and asks before posting unless it was explicitly told to create or update an issue.
+- Uses only existing labels and assigns no one unless asked.
+- Marks unverified claims as unverified, writes "Unknown" instead of guessing, and never includes secrets.
+- Ends the body with the Claude Code attribution line.
+
+**Requires:** `gh` (GitHub CLI).
+
+**Preloaded by:** No agents (used as a standalone skill).
+
+**Read more:** [Issue Writer skill](https://github.com/twistingmercury/agents-skills/blob/develop/skills/issue-writer/SKILL.md).
 
 [Back to top](#contents)
 
@@ -221,6 +247,7 @@ Most skills are preloaded into specific agents (e.g., `design-docs-writer` is pr
 - `/check-push-readiness` — Audit unpushed commits
 - `/design-docs-writer` — Create or update architecture docs
 - `/docker-first-ci` — Set up CI/CD
+- `/issue-writer` — Write or update an issue
 - `/mermaid-diagrams` — Add diagrams
 - `/prime` — Survey a project
 - `/readme-writer` — Create or update README

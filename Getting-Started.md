@@ -81,7 +81,7 @@ Quick list:
 - `bash`, `git`, `make`, Python 3.11+, `bats`
 - `shellcheck`, `markdownlint` (for linting)
 - `docker` (with Compose and buildx)
-- `gh` (GitHub CLI, used by `scaffold-project`)
+- `gh` (GitHub CLI, used by `issue-writer` and `scaffold-project`)
 - Language toolchains as needed (Go, Python, Node.js, .NET)
 
 [Back to top](#contents)

@@ -3,7 +3,7 @@
 Welcome to the agent ecosystem — a catalog of specialized Claude Code
 agents and reusable skills for AI-assisted software development.
 
-**Current Version**: v4.3.0 | **Maturity**: Basic (production-ready,
+**Current Version**: v4.4.0 | **Maturity**: Basic (production-ready,
 actively evolving)
 
 ## What This Is
@@ -13,8 +13,8 @@ framework. It ships:
 
 - **11 specialist agents** covering implementation, architecture,
   operations, and documentation
-- **8 portable skills** for common tasks: scaffolding, documentation,
-  CI/CD
+- **9 portable skills** for common tasks: scaffolding, documentation,
+  issues, CI/CD
 - **Coding rules** for code shape, clean architecture, library
   documentation, and working style
 - **Integration with superpowers** for brainstorming, planning, code
@@ -27,10 +27,10 @@ Adapt agents and rules to fit your project's needs.
 - **[[Getting-Started]]** — Install, prerequisites, how to request roles
 - **[[Agents]]** — All 11 specialists: what they do, when to use them,
   their preloaded skills and tools
-- **[[Skills]]** — The 8 portable skills and when to invoke them
+- **[[Skills]]** — The 9 portable skills and when to invoke them
 - **[[Per-Project-Settings]]** — Customize agents and skills for your project
 - **[[Rules-and-Conventions]]** — Always-on and language-specific rules
-- **[[Release-Notes-and-Migration]]** — Releases v2.0.0 through v4.3.0,
+- **[[Release-Notes-and-Migration]]** — Releases v2.0.0 through v4.4.0,
   with upgrade paths
 
 ## The Flow

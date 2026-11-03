@@ -75,7 +75,7 @@ List all agents and skills from the catalog that are currently installed in ~/.c
 
 Agents: shell script engineer, devops engineer, react software engineer, api architect, go software engineer, data architect, data engineer, technical writer, rlm subcall agent, dotnet software engineer, python software engineer
 
-Skills: check-push-readiness, design-docs-writer, docker-first-ci, mermaid-diagrams, prime, readme-writer, rlm, scaffold-project
+Skills: check-push-readiness, design-docs-writer, docker-first-ci, issue-writer, mermaid-diagrams, prime, readme-writer, rlm, scaffold-project
 
 Based on what you found about the project, propose which agents and skills should be turned off. For each one, briefly state why (e.g., "go software engineer: project is Python-only"). Give me the full proposed list and STOP — wait for me to confirm or adjust it before writing anything.
 

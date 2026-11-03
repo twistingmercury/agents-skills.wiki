@@ -2,40 +2,59 @@
 
 ## Contents
 
-- [v4.3.0 (November 2, 2026)](#v430-november-2-2026)
+- [v4.4.0 (November 3, 2026)](#v440-november-3-2026)
   - [What's New](#whats-new)
-  - [Breaking Change](#breaking-change)
   - [Upgrade Steps](#upgrade-steps)
-- [v4.2.0 (October 22, 2026)](#v420-october-22-2026)
+- [v4.3.0 (November 2, 2026)](#v430-november-2-2026)
   - [What's New](#whats-new-1)
+  - [Breaking Change](#breaking-change)
   - [Upgrade Steps](#upgrade-steps-1)
-- [v4.1.0 (October 8, 2026)](#v410-october-8-2026)
+- [v4.2.0 (October 22, 2026)](#v420-october-22-2026)
   - [What's New](#whats-new-2)
   - [Upgrade Steps](#upgrade-steps-2)
+- [v4.1.0 (October 8, 2026)](#v410-october-8-2026)
+  - [What's New](#whats-new-3)
+  - [Upgrade Steps](#upgrade-steps-3)
 - [v4.0.0 (October 6, 2026)](#v400-october-6-2026)
   - [Breaking Changes](#breaking-changes)
-  - [Upgrade Steps](#upgrade-steps-3)
-- [v3.0.0 (October 5, 2026)](#v300-october-5-2026)
-  - [What's New](#whats-new-3)
-  - [Breaking Change](#breaking-change-1)
   - [Upgrade Steps](#upgrade-steps-4)
+- [v3.0.0 (October 5, 2026)](#v300-october-5-2026)
+  - [What's New](#whats-new-4)
+  - [Breaking Change](#breaking-change-1)
+  - [Upgrade Steps](#upgrade-steps-5)
 - [v2.1.0 (October 5, 2026)](#v210-october-5-2026)
   - [Major Updates](#major-updates)
   - [Added](#added)
   - [Changed](#changed)
-  - [Upgrade Steps](#upgrade-steps-5)
+  - [Upgrade Steps](#upgrade-steps-6)
 - [v2.0.0 (September 30, 2026)](#v200-september-30-2026)
   - [Major Refactor](#major-refactor)
   - [Breaking Changes](#breaking-changes-1)
   - [Major Changes](#major-changes)
-  - [Upgrade Steps](#upgrade-steps-6)
+  - [Upgrade Steps](#upgrade-steps-7)
   - [What Stays the Same](#what-stays-the-same)
 - [Checking Your Version](#checking-your-version)
 - [Full Changelog](#full-changelog)
 
 Track releases and upgrade paths for the agent ecosystem.
 
-**Current version:** v4.3.0 (November 2, 2026)
+**Current version:** v4.4.0 (November 3, 2026)
+
+## v4.4.0 (November 3, 2026)
+
+### What's New
+
+- **New skill:** `issue-writer` writes or updates an issue from a fixed Context / The Work / Expected Result template, posting with `gh`. It asks before posting unless explicitly told to create an issue. See [[Skills]].
+
+### Upgrade Steps
+
+1. Update your checkout to v4.4.0.
+2. Run `make install` to install `issue-writer`.
+3. Restart Claude Code.
+
+[Back to top](#contents)
+
+---
 
 ## v4.3.0 (November 2, 2026)
 
